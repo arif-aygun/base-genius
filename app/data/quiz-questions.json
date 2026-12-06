@@ -1,594 +1,354 @@
 {
-  "lastUpdated": "2026-11-08T05:21:26.072193Z",
-  "weekNumber": 34,
+  "lastUpdated": "2026-12-06T06:42:19.359749Z",
+  "weekNumber": 35,
   "totalQuestions": 50,
   "questions": [
     {
       "id": 1,
-      "question": "In transaction 51 referenced by Jesse Pollak on August 29, 2026, what upgrade was executed on the Clanker contracts on Base mainnet?",
+      "question": "What major milestone for Farcaster clients was announced by Jesse Pollak on August 27, 2026?",
       "options": [
-        "Changing the contract lockers",
-        "Updating liquidity pool fee tiers",
-        "Migrating token contracts to OP Stack fraud proofs",
-        "Deploying a zero-knowledge prover contract"
+        "Both web and mobile Farcaster clients were open-sourced",
+        "Farcaster launched an official Android-only client",
+        "All Farcaster client development was discontinued",
+        "The client repository was made private"
       ],
       "correctIndex": 0,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak stated that earlier that day, upgrades were made by changing the lockers on Clanker contracts on Base mainnet (see tx 51).",
-      "difficulty": "hard",
-      "category": "technology"
-    },
-    {
-      "id": 2,
-      "question": "Why was the wallet implementation removed when the Farcaster web and mobile clients were open sourced?",
-      "options": [
-        "To reduce the repository bundle download size",
-        "Because the wallet implementation is not part of the protocol",
-        "Due to strict Apple App Store compliance guidelines",
-        "Because it had known, unpatched security vulnerabilities"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak explained in his notes: 'we removed the wallet implementation because it's not part of the protocol.'",
+      "explanation": "Jesse Pollak announced that both web & mobile farcaster clients were open sourced on GitHub.",
       "difficulty": "easy",
       "category": "product-update"
     },
     {
-      "id": 3,
-      "question": "How frequently will the snapshot be automatically updated according to Jesse Pollak's open-source client release notes?",
+      "id": 2,
+      "question": "Why did the Farcaster team remove the wallet implementation from the newly open-sourced client repository?",
       "options": [
-        "Daily",
-        "Bi-weekly",
-        "Weekly",
-        "Monthly"
+        "It had critical security vulnerabilities",
+        "It is not part of the underlying protocol",
+        "Coinbase requested exclusive wallet rights",
+        "Apple's App Store guidelines banned it"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak noted: 'snapshot will automatically be updated weekly.'",
+      "explanation": "Jesse Pollak noted: 'we removed the wallet implementation because it's not part of the protocol.'",
+      "difficulty": "easy",
+      "category": "technology"
+    },
+    {
+      "id": 3,
+      "question": "How frequently will the snapshot of the open-sourced Farcaster client repository automatically be updated?",
+      "options": [
+        "Daily",
+        "Weekly",
+        "Monthly",
+        "Bi-annually"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak specified that the 'snapshot will automatically be updated weekly.'",
       "difficulty": "medium",
       "category": "technology"
     },
     {
       "id": 4,
-      "question": "What GitHub repository URL did Jesse Pollak share for the open-sourced Farcaster clients?",
+      "question": "Which Safe transaction index executed the upgrade to change lockers on Clanker contracts on Base mainnet?",
       "options": [
-        "https://github.com/base-org/farcaster-web",
-        "https://github.com/farcasterxyz/client",
-        "https://github.com/neynar/farcaster-app",
-        "https://github.com/farcaster/hub-monorepo"
+        "Transaction 12",
+        "Transaction 42",
+        "Transaction 51",
+        "Transaction 100"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "The shared link for the open-source client repository was https://github.com/farcasterxyz/client.",
-      "difficulty": "easy",
+      "explanation": "Jesse Pollak directed users to 'See tx 51 for the new lockers' in the provided Base Safe transaction history.",
+      "difficulty": "hard",
       "category": "technology"
     },
     {
       "id": 5,
-      "question": "What were the three specific criteria outlined by Jesse Pollak in May 2026 for onboarding new Snapchain validators?",
+      "question": "On July 8, 2026, which network did Jesse Pollak report Clanker launching or operating on?",
       "options": [
-        "Stake 32 ETH, be based in North America, and run vanilla Geth",
-        "Run snapchain, not be Neynar, and be in a geographical region different from the current validator set",
-        "Hold a Neynar builder pass, run snapchain, and maintain 99.9% uptime",
-        "Be approved by governance token vote, run snapchain, and not be Coinbase"
+        "Arbitrum One",
+        "Robinhood mainnet",
+        "Optimism mainnet",
+        "Polygon PoS"
       ],
       "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak wrote: 'our criteria for adding validators right now is simple: run snapchain, not be neynar and be in a geographical region different from the current validator set.'",
+      "explanation": "Jesse Pollak posted: 'Clank clank on robinhood mainnet'.",
       "difficulty": "medium",
-      "category": "technology"
+      "category": "ecosystem"
     },
     {
       "id": 6,
-      "question": "When prioritizing Snapchain decentralization, what did Jesse Pollak identify as the core team's top two priorities in order?",
+      "question": "What is the primary function of Dan Romero's personal iOS app 'Simo'?",
       "options": [
-        "Low hardware requirements and high bandwidth",
-        "Geographical diversity and no majority",
-        "Consensus throughput and zero-downtime shard migration",
-        "Open-source client diversity and permissionless staking"
+        "Anki-compatible SRS flash card app",
+        "Farcaster analytics dashboard",
+        "Crypto portfolio tracker",
+        "Decentralized fitness tracker"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak explicitly stated: 'prioritizing stability, decentralize 1 variable at time. top 2 priorities in order right now - geo and no majority.'",
-      "difficulty": "hard",
-      "category": "technology"
+      "explanation": "Dan Romero described Simo as an 'Anki-compatible SRS flash card app for iOS' that uses Claude to generate decks.",
+      "difficulty": "easy",
+      "category": "product-update"
     },
     {
       "id": 7,
-      "question": "According to Jesse Pollak, when had Neynar's acquisition deal fully closed?",
+      "question": "What is the primary purpose of Dan Romero's iPhone app 'Glazier'?",
       "options": [
-        "Late February 2026",
-        "Middle of May 2026",
-        "Beginning of April 2026",
-        "End of August 2026"
-      ],
-      "correctIndex": 2,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse noted they were advocating for decentralization 'during the transition, and once the deal had fully closed at the beginning of april.'",
-      "difficulty": "medium",
-      "category": "ecosystem"
-    },
-    {
-      "id": 8,
-      "question": "Which external developer's pull requests did Jesse Pollak specifically mention having reviewed and merged into Snapchain?",
-      "options": [
-        "Cassie",
-        "Ace",
-        "Dan",
-        "Mircea"
-      ],
-      "correctIndex": 0,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak noted: 'we've merged contributions that came through PRs from outside the core team, including from cassie.'",
-      "difficulty": "medium",
-      "category": "community"
-    },
-    {
-      "id": 9,
-      "question": "On July 8, 2026, Jesse Pollak posted 'Clank clank on...' which mainnet?",
-      "options": [
-        "Optimism mainnet",
-        "Base mainnet",
-        "Arbitrum mainnet",
-        "Robinhood mainnet"
-      ],
-      "correctIndex": 3,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak posted: 'Clank clank on robinhood mainnet' on 2026-07-08.",
-      "difficulty": "easy",
-      "category": "ecosystem"
-    },
-    {
-      "id": 10,
-      "question": "In August 2026, which AWS service cluster upgrade did Jesse Pollak warn might cause brief downtime?",
-      "options": [
-        "ElastiCache cluster",
-        "RDS Aurora database cluster",
-        "Amazon OpenSearch cluster",
-        "Elastic Kubernetes Service (EKS) cluster"
-      ],
-      "correctIndex": 0,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak posted: 'fyi - making upgrades to our elasticache cluster in the next few hours. could result in a short downtime for a few minutes during that window.'",
-      "difficulty": "easy",
-      "category": "technology"
-    },
-    {
-      "id": 11,
-      "question": "What products were impacted by the unexpected downtime during maintenance reported by Jesse Pollak on June 15, 2026?",
-      "options": [
-        "Coinbase Base Bridge and smart wallet generation",
-        "Neynar API, webhook, and data products",
-        "Warpcast push notifications and media storage only",
-        "Snapchain consensus shard 0 and block explorer"
+        "Minting Liquid Glass NFTs",
+        "Experimenting with Liquid Glass layouts on a phone",
+        "Benchmarking GPU performance on iOS",
+        "Managing Base network validator nodes"
       ],
       "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak wrote that the unexpected downtime 'impacts neynar API, webhook and data products. working to sort it out with AWS support.'",
-      "difficulty": "medium",
-      "category": "technology"
-    },
-    {
-      "id": 12,
-      "question": "At approximately what block height did Snapchain mainnet shard 1 halt on April 11, 2026?",
-      "options": [
-        "~16M height",
-        "~32M height",
-        "~64M height",
-        "~100M height"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak reported: 'snapchain mainnet shard 1 has halted at ~32M height. we're actively working to resolve the incident.'",
-      "difficulty": "hard",
-      "category": "technology"
-    },
-    {
-      "id": 13,
-      "question": "At what specific time and date was shard 0 scheduled to cut over to an updated validator set in February 2026?",
-      "options": [
-        "12:00 PM UTC on Feb 24",
-        "8:00 AM UTC on Feb 20",
-        "5:00 PM UTC on Feb 28",
-        "12:00 AM UTC on Feb 24"
-      ],
-      "correctIndex": 0,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak posted: 'expecting some additional instability around 12:00 PM UTC on Feb 24 when shard 0 cuts over to the updated validator set.'",
-      "difficulty": "hard",
-      "category": "technology"
-    },
-    {
-      "id": 14,
-      "question": "What specific wallet balance pricing edge case was Jesse Pollak working to resolve on March 13, 2026?",
-      "options": [
-        "Tokens bridged from Solana showing zero balance",
-        "Tokens with super low liquidity USDC pairs not priced correctly",
-        "Staked ETH balances failing to calculate accrued rewards",
-        "ERC-721 floor valuations displaying in EUR instead of USD"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak highlighted: '1 known edge case fix that's in progress. > tokens with super low liquidity USDC pair\" are not priced correctly.'",
+      "explanation": "Dan Romero introduced Glazier as 'An iPhone app for experimenting with Liquid Glass layouts on a phone.'",
       "difficulty": "medium",
       "category": "product-update"
     },
     {
-      "id": 15,
-      "question": "Which character did Jesse Pollak claim in the Gnomie Ascii Sanctuary on April 21, 2026?",
+      "id": 8,
+      "question": "What design styling standard did Dan Romero reference when developing Glazier and Fatline's updated interface?",
       "options": [
-        "Mossy Meadowbrook",
-        "Bramble Nightshade",
-        "Scruffy Duskhollow",
-        "Rusty Pebblefoot"
+        "Material You",
+        "Liquid Glass",
+        "Neumorphism 2.0",
+        "Skeuomorphic Retro"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero mentioned experimenting with Liquid Glass layouts and following Apple's guidelines for Liquid Glass.",
+      "difficulty": "easy",
+      "category": "technology"
+    },
+    {
+      "id": 9,
+      "question": "Which AI model did Dan Romero credit with building native apps like Fatline in roughly two hours of human time?",
+      "options": [
+        "GPT-4o",
+        "Claude Opus 5.5",
+        "Gemini 1.5 Pro",
+        "Llama 3 70B"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero stated he was 'having fun with Claude Opus 5.5' and that Opus 5.5 took most of the time building Fatline.",
+      "difficulty": "easy",
+      "category": "technology"
+    },
+    {
+      "id": 10,
+      "question": "Which three platforms have open source clients available for Dan Romero's Fatline project?",
+      "options": [
+        "macOS, iOS, and Chrome extension",
+        "Windows, Android, and Firefox extension",
+        "macOS, Linux, and Web",
+        "iOS, Android, and Raycast extension"
+      ],
+      "correctIndex": 0,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero stated: 'Fatline now has 3 open source clients: 1. macOS 2. iOS 3. Chrome extension'.",
+      "difficulty": "medium",
+      "category": "product-update"
+    },
+    {
+      "id": 11,
+      "question": "How does the Fatline Chrome extension integrate Farcaster into the browser experience?",
+      "options": [
+        "It overlays casts directly onto YouTube videos",
+        "It lets users browse Farcaster while scrolling X, replacing the right sidebar",
+        "It injects tip buttons next to Google search results",
+        "It replaces the Chrome new-tab page with a Farcaster feed"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero described the Fatline Chrome extension as: 'Browse Farcaster while scrolling X. Replaces the right sidebar.'",
+      "difficulty": "medium",
+      "category": "product-update"
+    },
+    {
+      "id": 12,
+      "question": "What identity system do Fatline's private networks rely on?",
+      "options": [
+        "WorldID credentials",
+        "Farcaster FIDs",
+        "Google OAuth IDs",
+        "ENS domain hashes"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero stated: 'Private networks use Farcaster FIDs for identity but the backend is completely private.'",
+      "difficulty": "medium",
+      "category": "technology"
+    },
+    {
+      "id": 13,
+      "question": "Which infrastructure provider's MCP did Dan Romero mention using with Claude to set up Fatline private networks?",
+      "options": [
+        "Amazon Web Services",
+        "Cloudflare",
+        "Supabase",
+        "Vercel"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero noted that the 'Reference design works with Cloudflare (and their MCP makes it easy for Claude to set it up).'",
+      "difficulty": "medium",
+      "category": "technology"
+    },
+    {
+      "id": 14,
+      "question": "Approximately how long was the prompt Dan Romero asked Claude to generate for building an iOS app from scratch?",
+      "options": [
+        "~250 words",
+        "~500 words",
+        "~1,000 words",
+        "~5,000 words"
       ],
       "correctIndex": 2,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak's cast read: 'I claimed Scruffy Duskhollow in the Gnomie Ascii Sanctuary! 🌲'.",
+      "explanation": "Dan Romero wrote: 'I asked Claude to help create a ~1000 word prompt based on what it struggled and subsequently learned'.",
+      "difficulty": "hard",
+      "category": "technology"
+    },
+    {
+      "id": 15,
+      "question": "According to Dan Romero in November 2026, what is now considered 'the world's best programming language'?",
+      "options": [
+        "Swift",
+        "Python",
+        "Rust",
+        "English"
+      ],
+      "correctIndex": 3,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero posted: 'The world's best programming language is now English.'",
       "difficulty": "easy",
       "category": "community"
     },
     {
       "id": 16,
-      "question": "How did Jesse Pollak describe his appearance so attendees could find him at /frontiertower in April 2026?",
+      "question": "What were the top two priorities Jesse Pollak outlined for expanding the Snapchain validator set?",
       "options": [
-        "Base blue hoodie and dark sunglasses",
-        "Whale face and orange t-shirt",
-        "Neynar cap and grey sneakers",
-        "Black leather jacket and Coinbase backpack"
+        "High staking collateral and high bandwidth",
+        "Geographical distribution and no majority",
+        "ASIC hardware and multi-client diversity",
+        "Fast finality and low transaction fees"
       ],
       "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak told attendees: 'drop by, say hi, let's build. I'll be the one with the whale face, orange t-shirt.'",
-      "difficulty": "easy",
-      "category": "community"
+      "explanation": "Jesse Pollak stated: 'top 2 priorities in order right now - geo and no majority.'",
+      "difficulty": "medium",
+      "category": "technology"
     },
     {
       "id": 17,
-      "question": "Which two teams played in the cricket World Cup final that Jesse Pollak and his kids watched in March 2026?",
+      "question": "Why did Jesse Pollak state the team could not onboard validators running a modified fork of Snapchain?",
       "options": [
-        "Australia and England",
-        "India and New Zealand",
-        "India and South Africa",
-        "Pakistan and New Zealand"
+        "The source code is strictly proprietary",
+        "Snapchain is a live consensus system creating unverifiable operational and security risks",
+        "All validators must be hosted exclusively on AWS US-East-1",
+        "Validators running forks are legally prohibited by Base terms of service"
       ],
       "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak shared excitement about India's win (🇮🇳🏆) and noted that his kids 'now know New Zealand is a team and their colors are black.'",
-      "difficulty": "easy",
-      "category": "community"
+      "explanation": "Jesse explained that Snapchain is a live consensus system and running a fork creates risk they lack the external verification tooling and dev capacity to manage.",
+      "difficulty": "hard",
+      "category": "technology"
     },
     {
       "id": 18,
-      "question": "At which university laboratory did Jesse Pollak pull all-nighters playing DoTA or LoL during graduate school?",
+      "question": "At approximately what block height did Snapchain mainnet shard 1 halt on April 11, 2026?",
       "options": [
-        "MIT Media Lab",
-        "Stanford AI Lab",
-        "USC’s GamePipe Lab",
-        "UC Berkeley AMPLab"
+        "~10M height",
+        "~21M height",
+        "~32M height",
+        "~50M height"
       ],
       "correctIndex": 2,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak wrote: 'In grad school, there were days I pulled all nighters playing DoTA or LoL with friends at USC’s GamePipe Lab.'",
-      "difficulty": "medium",
-      "category": "community"
+      "explanation": "Jesse Pollak reported: 'snapchain mainnet shard 1 has halted at ~32M height.'",
+      "difficulty": "hard",
+      "category": "technology"
     },
     {
       "id": 19,
-      "question": "On which Neynar portal did Jesse Pollak post that developers can obtain daily reward credits to build?",
+      "question": "When did the Neynar acquisition deal fully close according to Jesse Pollak's May 2026 validator update?",
       "options": [
-        "neynar.com/studio",
-        "neynar.com/developer",
-        "neynar.com/credits",
-        "neynar.com/sandbox"
+        "October 2025",
+        "January 2026",
+        "Beginning of April 2026",
+        "End of May 2026"
+      ],
+      "correctIndex": 2,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak mentioned running Neynar's validator 'once the deal had fully closed at the beginning of april.'",
+      "difficulty": "medium",
+      "category": "ecosystem"
+    },
+    {
+      "id": 20,
+      "question": "What step did the Farcaster team take in early May 2026 to prepare for geographical validator decentralization?",
+      "options": [
+        "Migrating all nodes to decentralized satellite relays",
+        "Testing the movement of a testnet node and mainnet validator to a different continent",
+        "Banning US-based validator participation",
+        "Requiring all validators to run on local residential internet"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak posted that they were testing moving a testnet node and mainnet validator over to another continent to pave the way for geo-diversity.",
+      "difficulty": "medium",
+      "category": "ecosystem"
+    },
+    {
+      "id": 21,
+      "question": "Which multiplayer or web experiment hosted on Neynar did Brian Armstrong share on April 9, 2026?",
+      "options": [
+        "Pokemon Snap together on the same screen",
+        "Decentralized Runescape clone",
+        "Multiplayer Tetris with Base gas tokens",
+        "Base Chess tournament"
       ],
       "correctIndex": 0,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak shared: 'daily reward credits to build on neynar.com/studio'.",
-      "difficulty": "easy",
-      "category": "product-update"
-    },
-    {
-      "id": 20,
-      "question": "What is the 5-step bug resolution process described as 'The Neynar way' practiced by @grin?",
-      "options": [
-        "1. Discord ping 2. hotfix 3. lint 4. push 5. celebrate",
-        "1. Detailed linear ticket 2. magic 3. test + review 4. ship 5. reply back to the bug reporter",
-        "1. GitHub issue 2. dev review 3. staging deploy 4. QA signoff 5. tweet update",
-        "1. PagerDuty alert 2. investigate 3. write postmortem 4. patch 5. send bounty"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak summarized: 'Step 1. Detailed linear ticket 2. magic 3. test + review 4. ship 5. reply back to the bug reporter. This is the Neynar way 🪐'.",
-      "difficulty": "medium",
-      "category": "community"
-    },
-    {
-      "id": 21,
-      "question": "Which channel farm were Jesse Pollak's kids asking to have their own plots in during February 2026?",
-      "options": [
-        "/gnomie-sanctuary",
-        "/base-farm",
-        "/fruitling-valley",
-        "/onchain-gardens"
-      ],
-      "correctIndex": 2,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak posted: 'My kids are now asking for their own /fruitling-valley farms' on 2026-02-15.",
+      "explanation": "Brian Armstrong shared a Neynar app link asking: 'what if we can all play pokemon together on the same screen'.",
       "difficulty": "easy",
       "category": "community"
     },
     {
       "id": 22,
-      "question": "What FIP (Farcaster Improvement Proposal) did Jesse Pollak request reviews or feedback on in April 2026?",
+      "question": "What developer API capability did Brian Armstrong ask @neynar about on March 25, 2026?",
       "options": [
-        "Snapchain Sharding FIP",
-        "Snapchain Signers FIP",
-        "Decentralized Storage FIP",
-        "Cross-Chain Identity FIP"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak posted on 2026-04-23: 'Looking for feedback or reviews on the Snapchain Signers FIP'.",
-      "difficulty": "medium",
-      "category": "technology"
-    },
-    {
-      "id": 23,
-      "question": "In early May 2026, how did the Snapchain team test geographic validator distribution before onboarding outside operators?",
-      "options": [
-        "By spinning up cloud nodes in five AWS regions simultaneously",
-        "By moving a testnet node and then a mainnet validator to a different continent",
-        "By partnering with local ISPs across South America and Asia",
-        "By requiring all existing node runners to use residential VPNs"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak stated: 'this week - we're testing moving one our testnet nodes to a different continent. next week - we'll move one of our farcaster mainnet validators over to another continent.'",
-      "difficulty": "medium",
-      "category": "technology"
-    },
-    {
-      "id": 24,
-      "question": "According to Dan Romero's Snapchain node wishlist on October 16, 2026, what was his desired retention duration for network content?",
-      "options": [
-        "No more than 24 hours of content",
-        "No more than 7 days worth of content",
-        "Exactly 30 days of rolling history",
-        "Complete historical archive synced on request"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero's wishlist noted: '2. I don’t want to keep more than 7 days worth of content.'",
-      "difficulty": "medium",
-      "category": "product-update"
-    },
-    {
-      "id": 25,
-      "question": "What was item #1 on Dan Romero's Snapchain node wishlist?",
-      "options": [
-        "Sync only a subset of the network",
-        "Store messages completely offchain in SQLite",
-        "Support full validator staking from a mobile phone",
-        "Eliminate shard consensus latency"
+        "An API to check if a user is a builder (e.g., miniapp dev, project owner)",
+        "An automated bot to execute trades on Aerodrome",
+        "An endpoint to query real-time Base sequencer revenue",
+        "A fiat off-ramp webhook"
       ],
       "correctIndex": 0,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero wrote: 'Snapchain node wishlist 1. I want to sync only a subset of the network.'",
-      "difficulty": "easy",
-      "category": "product-update"
-    },
-    {
-      "id": 26,
-      "question": "Which of the following was listed on Dan Romero's client wishlist on October 16, 2026?",
-      "options": [
-        "Add integrated DEX swaps",
-        "Restrict notifications to mutuals only",
-        "Add multi-account switching tabs",
-        "Enable auto-minting of casts to Base"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero's client wishlist included: 1. Restrict notifications to mutuals only, 2. Remove channels, 3. Remove wallet, 4. Reverse chronological following only feed.",
-      "difficulty": "medium",
-      "category": "product-update"
-    },
-    {
-      "id": 27,
-      "question": "What tools and models did Dan Romero combine to get the open-source Farcaster client running on the iOS Simulator on his MacBook?",
-      "options": [
-        "Cursor + Claude 3.5 Sonnet",
-        "GitHub Copilot + GPT-4o",
-        "Codex + GPT5.6 Sol and goal",
-        "Xcode AI + Llama 3 Code"
-      ],
-      "correctIndex": 2,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero posted: 'I was able to get the Farcaster client running on the iOS Simulator on my MacBook using Codex + GPT5.6 Sol and goal.'",
-      "difficulty": "hard",
-      "category": "technology"
-    },
-    {
-      "id": 28,
-      "question": "How long and how many tokens did it take for Dan Romero's AI agent setup to get the Farcaster client running on the iOS Simulator?",
-      "options": [
-        "45 minutes and 420,000 tokens",
-        "2 hours and 10 minutes and 1,134,938 tokens",
-        "3 hours and 30 minutes and 2,150,000 tokens",
-        "1 hour and 15 minutes and 780,240 tokens"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero detailed: 'It took 2 hours and 10 minutes and 1,134,938 tokens.'",
-      "difficulty": "hard",
-      "category": "technology"
-    },
-    {
-      "id": 29,
-      "question": "Where can developers access the agent guide created by Dan Romero to run the Farcaster client with lower token overhead?",
-      "options": [
-        "https://github.com/farcasterxyz/client-agent-docs",
-        "https://github.com/base-org/farcaster-ios-guide",
-        "https://github.com/danromero/farcaster-client-agent-guide",
-        "https://github.com/neynar/agent-client-setup"
-      ],
-      "correctIndex": 2,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero linked to his repo: https://github.com/danromero/farcaster-client-agent-guide.",
-      "difficulty": "medium",
-      "category": "technology"
-    },
-    {
-      "id": 30,
-      "question": "On August 23, 2026, what location did Dan Romero cast that he was flying over?",
-      "options": [
-        "Somewhere over Utah",
-        "Somewhere over Colorado",
-        "Somewhere over Nebraska",
-        "Somewhere over California"
-      ],
-      "correctIndex": 0,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero posted simply: 'Somewhere over Utah' on 2026-08-23.",
-      "difficulty": "easy",
-      "category": "community"
-    },
-    {
-      "id": 31,
-      "question": "According to Dan Romero on October 16, 2026, since what year has @balajis.eth been talking about having a social network?",
-      "options": [
-        "2011",
-        "2013",
-        "2017",
-        "2020"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero posted: 'Looking forward to @balajis.eth finally having a social network. He’s been talking about it since 2013.'",
-      "difficulty": "medium",
-      "category": "ecosystem"
-    },
-    {
-      "id": 32,
-      "question": "What grocery item did Brian Armstrong repeatedly resolve NOT to buy simply because it was Pokémon themed?",
-      "options": [
-        "Chef Boyardee ravioli",
-        "Kraft Mac & Cheese",
-        "SpaghettiOs",
-        "Campbell's chicken noodle soup"
-      ],
-      "correctIndex": 2,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Brian Armstrong posted on 2026-06-03: 'I will not buy SpaghettiOs just because they are Pokémon themed' three times.",
-      "difficulty": "easy",
-      "category": "community"
-    },
-    {
-      "id": 33,
-      "question": "On May 15, 2026, which two things did Brian Armstrong mention pairing together for his 'day 1'?",
-      "options": [
-        "Instacart & Cursor",
-        "DoorDash & Claude Code",
-        "Uber Eats & GitHub Copilot",
-        "TaskRabbit & ChatGPT"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Brian Armstrong posted: 'day 1 of doordash & claude code my hourly rate not looking so bright chat'.",
-      "difficulty": "easy",
-      "category": "technology"
-    },
-    {
-      "id": 34,
-      "question": "Which website referral did Brian Armstrong post offering 1 month free, thanking user @ace?",
-      "options": [
-        "https://www.noscroll.com/ref/dRcX36wZ",
-        "https://www.readwise.com/ref/dRcX36wZ",
-        "https://www.focusmate.com/ref/dRcX36wZ",
-        "https://www.warpcast.com/ref/dRcX36wZ"
-      ],
-      "correctIndex": 0,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Brian Armstrong posted: 'get 1 mo free! thanks for the referral @ace https://www.noscroll.com/ref/dRcX36wZ'.",
-      "difficulty": "medium",
-      "category": "ecosystem"
-    },
-    {
-      "id": 35,
-      "question": "What was the URL of the Pokémon game shared by Brian Armstrong hosted on Neynar's infrastructure?",
-      "options": [
-        "https://pokemon-snap.host.neynar.app/game",
-        "https://pokemon-multiplayer.host.neynar.app/",
-        "https://play-pokemon.host.neynar.app/live",
-        "https://snap-pokemon.host.neynar.app/play"
-      ],
-      "correctIndex": 0,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Brian Armstrong shared: 'but what if we can all play pokemon together on the same screen no trolls pls https://pokemon-snap.host.neynar.app/game'.",
-      "difficulty": "medium",
-      "category": "ecosystem"
-    },
-    {
-      "id": 36,
-      "question": "What retro video game hosted on Neynar did Brian Armstrong post about with the question 'But can it run...?'",
-      "options": [
-        "Tetris",
-        "DOOM",
-        "Wolfenstein 3D",
-        "Pac-Man"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Brian Armstrong posted: 'But can it run DOOM? https://doom-snap-fc.host.neynar.app/'.",
-      "difficulty": "medium",
-      "category": "technology"
-    },
-    {
-      "id": 37,
-      "question": "On March 25, 2026, what API functionality did Brian Armstrong ask @neynar about?",
-      "options": [
-        "Checking whether a cast contains AI-generated media",
-        "Checking if a user is a builder (e.g., miniapp dev, project owner)",
-        "Calculating cumulative gas spent across Base and Farcaster",
-        "Detecting automated bot followers in user profiles"
-      ],
-      "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
       "explanation": "Brian Armstrong asked: '@neynar do you have an api to check if a user is a builder or not? for example miniapp dev, project owner, etc'.",
@@ -596,212 +356,452 @@
       "category": "product-update"
     },
     {
-      "id": 38,
-      "question": "For how much did Brian Armstrong offer an AMA (Ask Me Anything) via @bigeon?",
+      "id": 23,
+      "question": "How much did Brian Armstrong charge users for 'ask me anything' questions via @bigeon in March 2026?",
       "options": [
-        "$0.05",
-        "$0.10",
+        "Free",
         "$0.25",
-        "$1.00"
+        "$1.00",
+        "$5.00"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Brian Armstrong posted: 'thanks for the beep @bigeon ask me anything for $0.25'.",
+      "difficulty": "easy",
+      "category": "community"
+    },
+    {
+      "id": 24,
+      "question": "Which developer tool did Brian Armstrong pair with DoorDash in his May 15, 2026 cast?",
+      "options": [
+        "Cursor",
+        "Claude Code",
+        "GitHub Copilot",
+        "Replit Agent"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Brian Armstrong posted: 'day 1 of doordash & claude code my hourly rate not looking so bright chat'.",
+      "difficulty": "easy",
+      "category": "community"
+    },
+    {
+      "id": 25,
+      "question": "How did Jesse Pollak tell attendees to identify him at the /frontiertower meetup on April 11, 2026?",
+      "options": [
+        "A blue Base hoodie and cap",
+        "A whale face and an orange t-shirt",
+        "A Coinbase backpack and sunglasses",
+        "A builder badge and yellow sneakers"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak wrote: 'I\\'ll be the one with the whale face, orange t-shirt.'",
+      "difficulty": "medium",
+      "category": "community"
+    },
+    {
+      "id": 26,
+      "question": "Which Farcaster Improvement Proposal (FIP) did Jesse Pollak seek community reviews on in late April 2026?",
+      "options": [
+        "Snapchain Sharding FIP",
+        "Snapchain Signers FIP",
+        "Account Recovery FIP",
+        "Dynamic Gas Pricing FIP"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak posted: 'Looking for feedback or reviews on the Snapchain Signers FIP'.",
+      "difficulty": "medium",
+      "category": "technology"
+    },
+    {
+      "id": 27,
+      "question": "What character did Jesse Pollak claim in the Gnomie Ascii Sanctuary in April 2026?",
+      "options": [
+        "Rusty Ironbeard",
+        "Scruffy Duskhollow",
+        "Bramble Oakfoot",
+        "Pip Shadowleaf"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak posted: 'I claimed Scruffy Duskhollow in the Gnomie Ascii Sanctuary! 🌲'.",
+      "difficulty": "hard",
+      "category": "community"
+    },
+    {
+      "id": 28,
+      "question": "Which AWS caching service upgrade did Jesse Pollak warn could cause a brief downtime on August 12, 2026?",
+      "options": [
+        "DynamoDB Accelerator (DAX)",
+        "ElastiCache cluster",
+        "CloudFront Edge Cache",
+        "MemoryDB for Redis"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak posted: 'making upgrades to our elasticache cluster in the next few hours. could result in a short downtime for a few minutes'.",
+      "difficulty": "medium",
+      "category": "technology"
+    },
+    {
+      "id": 29,
+      "question": "What core Neynar services experienced unexpected downtime on June 15, 2026 due to maintenance?",
+      "options": [
+        "Only the web interface",
+        "Neynar API, webhooks, and data products",
+        "Domain DNS resolution and email services",
+        "Base L2 bridge relays"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak stated that unexpected downtime 'impacts neynar API, webhook and data products.'",
+      "difficulty": "medium",
+      "category": "technology"
+    },
+    {
+      "id": 30,
+      "question": "What specific wallet pricing edge case did Jesse Pollak note was in progress of being resolved on March 13, 2026?",
+      "options": [
+        "Tokens paired with wrapped Bitcoin displaying negative fees",
+        "Tokens with super low liquidity USDC pairs not pricing correctly",
+        "NFT floor prices lagging OpenSea listings",
+        "Base gas fee token conversions rounding to zero"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak noted: '1 known edge case fix that\\'s in progress. > tokens with super low liquidity USDC pair\" are not priced correctly.'",
+      "difficulty": "hard",
+      "category": "technology"
+    },
+    {
+      "id": 31,
+      "question": "What term did Dan Romero highlight as a good reframe of the 'sufficiently decentralized' concept?",
+      "options": [
+        "Omnicentralized",
+        "Polycentralized",
+        "Metacentralized",
+        "Hyperdecentralized"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero wrote: 'Polycentralized is a good reframe of the sufficiently decentralized concept.'",
+      "difficulty": "medium",
+      "category": "ecosystem"
+    },
+    {
+      "id": 32,
+      "question": "When discussing polycentralization, which past era of Farcaster channels did Dan Romero fondly recall?",
+      "options": [
+        "2020-2021",
+        "2021-2022",
+        "2023-2024",
+        "Early 2026"
       ],
       "correctIndex": 2,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Brian Armstrong posted: 'thanks for the beep @bigeon ask me anything for $0.25'.",
+      "explanation": "Dan Romero noted: 'Also some elements of what made channels special for a subset of people in 2023-2024.'",
+      "difficulty": "hard",
+      "category": "ecosystem"
+    },
+    {
+      "id": 33,
+      "question": "In March 2024, the official Base account shared a link to Ash Prabaker's newsletter titled what?",
+      "options": [
+        "How Base Scaled to 10M Transactions",
+        "i just wanna go viral on tiktok help",
+        "Why Onchain Revenue Matters",
+        "The Guide to Modern Ethereum Rollups"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "The official Base account shared the link: 'https://www.ashprabaker.com/p/i-just-wanna-go-viral-on-tiktok-help'.",
+      "difficulty": "hard",
+      "category": "community"
+    },
+    {
+      "id": 34,
+      "question": "When was the official Base account's very first cast published?",
+      "options": [
+        "October 24, 2022",
+        "January 1, 2023",
+        "February 23, 2023",
+        "August 9, 2023"
+      ],
+      "correctIndex": 0,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "The official Base account posted: 'First cast - can’t wait to see where this road takes me!' on 2022-10-24.",
+      "difficulty": "easy",
+      "category": "ecosystem"
+    },
+    {
+      "id": 35,
+      "question": "What was the name of the Python repository Mircea Pasoi created in April 2023 to learn how Farcaster Hubs work?",
+      "options": [
+        "py_farcaster",
+        "hub_py",
+        "farcaster_node_py",
+        "snapchain_python"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Mircea Pasoi built an incomplete Python port of @farcaster/hub-nodejs named 'hub_py'.",
+      "difficulty": "easy",
+      "category": "technology"
+    },
+    {
+      "id": 36,
+      "question": "What NFT did Mircea Pasoi mint on October 12, 2023?",
+      "options": [
+        "Base Is For Builders",
+        "Farcaster Is Open For Everyone",
+        "Onchain Summer Genesis",
+        "Optimism Superchain Pass"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Mircea Pasoi posted: 'I just minted Farcaster Is Open For Everyone'.",
+      "difficulty": "medium",
+      "category": "community"
+    },
+    {
+      "id": 37,
+      "question": "What was the first role Mircea Pasoi's team hired for after closing their fundraising round in November 2023?",
+      "options": [
+        "Smart Contract Auditor",
+        "Product Designer",
+        "Go / Rust Backend Engineer",
+        "Head of Growth"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Mircea Pasoi posted: 'the first role we\\'re hiring for is a product designer to help shape our product from the ground up.'",
+      "difficulty": "hard",
+      "category": "ecosystem"
+    },
+    {
+      "id": 38,
+      "question": "What did Jesse Pollak's short June 26, 2026 cast 'They're accepting muggle money now' refer to in crypto slang?",
+      "options": [
+        "Acceptance of fiat / traditional fiat currency",
+        "Acceptance of gold-backed stablecoins",
+        "Trading of magic Internet money (meme coins)",
+        "Zero-knowledge proofs on Base"
+      ],
+      "correctIndex": 0,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "In crypto parlance, 'muggle money' refers to traditional non-crypto fiat currency.",
       "difficulty": "medium",
       "category": "ecosystem"
     },
     {
       "id": 39,
-      "question": "In what month and year was the very first cast posted by the official Base account?",
+      "question": "Which branded canned pasta did Brian Armstrong jokingly claim he would resist buying in June 2026?",
       "options": [
-        "October 2022",
-        "January 2023",
-        "March 2023",
-        "August 2023"
+        "Super Mario Chef Boyardee",
+        "Pokémon themed SpaghettiOs",
+        "Sonic the Hedgehog Ravioli",
+        "Pac-Man Mac & Cheese"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "The Base official account made its 'First cast - can’t wait to see where this road takes me!' on 2022-10-24.",
+      "explanation": "Brian Armstrong repeated three times: 'I will not buy SpaghettiOs just because they are Pokémon themed.'",
       "difficulty": "easy",
-      "category": "ecosystem"
+      "category": "community"
     },
     {
       "id": 40,
-      "question": "Whose newsletter link did Base official share on March 15, 2024, after mentioning doubling revenue the previous week?",
+      "question": "Who provided Brian Armstrong with a referral code for a free month of NoScroll?",
       "options": [
-        "Ash Prabaker",
-        "Jesse Pollak",
-        "Dan Romero",
-        "Brian Armstrong"
+        "@dwr",
+        "@ace",
+        "@jessepollak",
+        "@vitalik"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Base official linked to: https://www.ashprabaker.com/p/i-just-wanna-go-viral-on-tiktok-help.",
+      "explanation": "Brian Armstrong posted: 'get 1 mo free! thanks for the referral @ace https://www.noscroll.com/ref/dRcX36wZ'.",
       "difficulty": "medium",
-      "category": "ecosystem"
+      "category": "community"
     },
     {
       "id": 41,
-      "question": "What repository was shared by the user on the @coinbase account in April 2023 for a Python port of @farcaster/hub-nodejs?",
+      "question": "Which of the following was explicitly listed as an update to Fatline iOS in late November 2026?",
       "options": [
-        "https://github.com/mirceapasoi/hub_py",
-        "https://github.com/coinbase/farcaster-python-hub",
-        "https://github.com/farcaster/hub-python",
-        "https://github.com/mirceap/pyfarcaster"
+        "Integration of Solana keypairs",
+        "Private networks now have push notifications",
+        "Automated DEX swapping in comments",
+        "Voice rooms powered by WebRTC"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero listed: '- Private networks now have push notifications' among Fatline iOS updates.",
+      "difficulty": "medium",
+      "category": "product-update"
+    },
+    {
+      "id": 42,
+      "question": "Roughly how much active human time did Dan Romero invest over a week to build Fatline with Claude Opus 5.5?",
+      "options": [
+        "~2 hours",
+        "~15 hours",
+        "~40 hours",
+        "~80 hours"
       ],
       "correctIndex": 0,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "The user on the Coinbase account posted: 'Here's a link to the repo in case others are interested: https://github.com/mirceapasoi/hub_py'.",
+      "explanation": "Dan Romero stated: 'This took ~2 hours of my time (and a lot more time for Opus 5.5) over a week.'",
       "difficulty": "medium",
       "category": "technology"
     },
     {
-      "id": 42,
-      "question": "What NFT did the Coinbase account announce minting on October 12, 2023?",
+      "id": 43,
+      "question": "What did Jesse Pollak state regarding community code contributions to the official open-sourced Farcaster clients?",
       "options": [
-        "Base Camp Genesis",
-        "Onchain Summer Pass",
-        "Farcaster Is Open For Everyone",
-        "Stand With Crypto Supporter"
+        "All pull requests will be reviewed and merged within 24 hours",
+        "They won't be merging in contributions, leaving that for the next stewards of Farcaster",
+        "Contributions are accepted only if accompanied by a security deposit",
+        "External code contributions must be written in Rust"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "The Coinbase handle posted: 'I just minted Farcaster Is Open For Everyone' on 2023-10-12.",
+      "explanation": "Jesse Pollak stated: 'we won’t be merging in contributions, we’ll leave that decision for the next stewards of Farcaster.'",
+      "difficulty": "easy",
+      "category": "product-update"
+    },
+    {
+      "id": 44,
+      "question": "Who did Jesse Pollak quote on August 17, 2026 regarding Farcaster needing a different operational setup?",
+      "options": [
+        "@dwr",
+        "@rish",
+        "@vitalik",
+        "@brian_armstrong"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Jesse Pollak wrote: '@rish said it well - farcaster needs a different setup than we can provide.'",
       "difficulty": "easy",
       "category": "ecosystem"
     },
     {
-      "id": 43,
-      "question": "What was the first position Mircea Pasoi was hiring for after closing fundraising in November 2023?",
-      "options": [
-        "Smart contract security auditor",
-        "Product designer",
-        "Lead distributed systems engineer",
-        "Developer relations advocate"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "The post stated: 'We just closed our fundraising, and the first role we're hiring for is a product designer to help shape our product from the ground up.'",
-      "difficulty": "medium",
-      "category": "ecosystem"
-    },
-    {
-      "id": 44,
-      "question": "Why did Jesse Pollak refuse to onboard validators running modified versions or forks of Snapchain?",
-      "options": [
-        "Forks do not support Ethereum L1 blob data verification",
-        "Forked nodes create consensus verification risks the core team lacks external tooling and dev capacity to manage",
-        "Modified clients require separate protocol token staking which violates Base rules",
-        "Neynar's software license restricts third parties from compiling custom binaries"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak explained that running a fork 'creates risk we don't currently have systems set up to verify from the outside and don't have the dev capacity to take on right now.'",
-      "difficulty": "hard",
-      "category": "technology"
-    },
-    {
       "id": 45,
-      "question": "What distinction did Jesse Pollak make regarding external PRs (such as Cassie's) versus the code running on Snapchain mainnet?",
+      "question": "Which specific Snapchain shard experienced a temporary halt at ~32M block height on April 11, 2026?",
       "options": [
-        "External PRs run in a separate sandboxed execution shard",
-        "External PRs were significantly edited and rewritten, so mainnet code is not a 1:1 copy",
-        "External PRs are only deployed to testnet and never run on mainnet",
-        "External contributions must be signed by three multisig members before bytecode compilation"
+        "Shard 0",
+        "Shard 1",
+        "Shard 4",
+        "Beacon Shard"
       ],
       "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak stated: 'we've also significantly edited and rewritten portions of what was submitted. the codebase running on mainnet today is not a 1:1 copy of any external PR.'",
-      "difficulty": "hard",
+      "explanation": "Jesse Pollak announced: 'snapchain mainnet shard 1 has halted at ~32M height.'",
+      "difficulty": "medium",
       "category": "technology"
     },
     {
       "id": 46,
-      "question": "Whose opinion did Jesse Pollak agree with on August 17, 2026, regarding Farcaster needing a protocol that is 'more decentralized, more distributed, and significantly less expensive'?",
+      "question": "How did Jesse Pollak address external PRs submitted by contributor Cassie to the Snapchain codebase?",
       "options": [
-        "@dwr",
-        "@vitalik.eth",
-        "@rish",
-        "@balajis.eth"
+        "They rejected all external PRs outright without reviewing them",
+        "They merged external PRs but heavily edited and rewrote code, meaning mainnet was not a 1:1 copy",
+        "They adopted Cassie's branch as the primary canonical mainnet fork",
+        "Cassie's PRs were moved directly into Base L2 smart contracts"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak posted: '@rish said it well - farcaster needs a different setup than we can provide.'",
-      "difficulty": "medium",
-      "category": "community"
+      "explanation": "Jesse Pollak explained that while they merged contributions from outside PRs (including Cassie), they significantly edited and rewrote code so it was not a 1:1 copy.",
+      "difficulty": "hard",
+      "category": "technology"
     },
     {
       "id": 47,
-      "question": "What was Dan Romero's immediate public reaction on August 27, 2026, to the Farcaster web and mobile clients being open sourced?",
+      "question": "In March 2023, what question did base_official ask gym goers on Farcaster?",
       "options": [
-        "'Huge milestone for decentralized social!'",
-        "'Cool to see the Farcaster client open source!'",
-        "'Time to fork and ship custom feeds.'",
-        "'Finally, open source clients are here.'"
+        "What is your maximum bench press PR?",
+        "What’s the best advice you have for staying consistent but still pushing yourself?",
+        "Which pre-workout brand provides the cleanest energy?",
+        "Do you prefer morning or evening workout sessions?"
       ],
       "correctIndex": 1,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Dan Romero posted: 'Cool to see the Farcaster client open source!' on 2026-08-27.",
+      "explanation": "Base official posted: 'Gym goers: What’s the best advice you have for staying consistent but still pushing yourself?'.",
       "difficulty": "medium",
-      "category": "product-update"
-    },
-    {
-      "id": 48,
-      "question": "What underlying operational change led to wallet balances temporarily showing inaccurately on March 13, 2026?",
-      "options": [
-        "Switching balance data sources/where wallet balances are fetched from",
-        "A deep block reorg on Base causing indexer desynchronization",
-        "Migrating ERC-20 token tracking from Ethereum L1 to Base L2",
-        "An unexpected AWS outage affecting Neynar balance endpoints"
-      ],
-      "correctIndex": 0,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Jesse Pollak explained: 'Working through some underlying changes to where we fetch wallet balances from. Quite a few token and total balances are showing up inaccurately right now...'",
-      "difficulty": "hard",
-      "category": "product-update"
-    },
-    {
-      "id": 49,
-      "question": "What reason did Brian Armstrong give for being unable to attend an event in person on April 10, 2026?",
-      "options": [
-        "He was traveling on an international business trip",
-        "His waifu needed help changing their little one's diapers",
-        "He was monitoring a critical validator upgrade on Base",
-        "He was stuck doing DoorDash deliveries with Claude Code"
-      ],
-      "correctIndex": 1,
-      "sourceUrl": "https://warpcast.com/~/channel/base",
-      "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "Brian Armstrong wrote: 'i wish i could go, my waifu needs help changing our little one's diapers will be there in spirit 🙏'.",
-      "difficulty": "hard",
       "category": "community"
     },
     {
-      "id": 50,
-      "question": "In crypto culture and Jesse Pollak's post on June 26, 2026 ('They're accepting muggle money now'), what does 'muggle money' refer to?",
+      "id": 48,
+      "question": "What classic retro game running on Neynar did Brian Armstrong ask 'But can it run...?' about in April 2026?",
       "options": [
-        "Traditional fiat currency",
-        "Unbacked algorithmic stablecoins",
-        "Testnet faucet ETH",
-        "Dogecoin and meme tokens"
+        "Tetris",
+        "DOOM",
+        "Pac-Man",
+        "Crysis"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Brian Armstrong posted: 'But can it run DOOM? https://doom-snap-fc.host.neynar.app/'.",
+      "difficulty": "easy",
+      "category": "technology"
+    },
+    {
+      "id": 49,
+      "question": "How did Dan Romero conceptualize the user experience of Fatline private networks?",
+      "options": [
+        "Think Telegram channels but with decentralized governance",
+        "Think Discord but with Farcaster / Twitter form factor",
+        "Think Slack workspaces with built-in Ethereum staking",
+        "Think Reddit forums but with token-gated subreddits"
+      ],
+      "correctIndex": 1,
+      "sourceUrl": "https://warpcast.com/~/channel/base",
+      "sourceCast": "Base ecosystem on Farcaster",
+      "explanation": "Dan Romero summarized the network design as: 'Think Discord but with Farcaster / Twitter form factor.'",
+      "difficulty": "medium",
+      "category": "product-update"
+    },
+    {
+      "id": 50,
+      "question": "What Safe contract address on Base mainnet was associated with the Clanker contract locker upgrade in August 2026?",
+      "options": [
+        "0xEea96d959963EaB488A3d4B7d5d347785cf1Eab8",
+        "0x000000000000000000000000000000000000dEaD",
+        "0x4200000000000000000000000000000000000006",
+        "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045"
       ],
       "correctIndex": 0,
       "sourceUrl": "https://warpcast.com/~/channel/base",
       "sourceCast": "Base ecosystem on Farcaster",
-      "explanation": "In crypto slang, 'muggle money' refers to traditional government-issued fiat currency accepted by non-crypto native systems.",
-      "difficulty": "medium",
-      "category": "ecosystem"
+      "explanation": "The Safe URL in Jesse Pollak's post explicitly lists the address 'base:0xEea96d959963EaB488A3d4B7d5d347785cf1Eab8'.",
+      "difficulty": "hard",
+      "category": "technology"
     }
   ]
 }
